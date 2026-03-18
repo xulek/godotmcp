@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://u0ff8kpik7rq"]
+
+[ext_resource type="PackedScene" path="res://scenes/main.tscn" id="1_s7er4"]
+
+[node name="Main" type="Node2D" unique_id=881238889]
+
+[node name="MCP_ITest_Instance" type="Node2D" parent="." unique_id=1476460647 instance=ExtResource("1_s7er4")]
+process_priority = 11

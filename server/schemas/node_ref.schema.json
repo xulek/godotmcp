@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "godot-mcp/node-ref",
+  "title": "NodeRef",
+  "type": "object",
+  "required": ["scene_path", "node_path"],
+  "properties": {
+    "scene_path": {"type": "string", "pattern": "^res://"},
+    "node_path": {"type": "string"},
+    "node_id": {"type": ["string", "null"]}
+  },
+  "additionalProperties": false
+}

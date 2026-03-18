@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "godot-mcp/guarded-action",
+  "title": "GuardedAction",
+  "type": "object",
+  "required": ["action", "risk_level", "reason", "token", "expires_at", "payload"],
+  "properties": {
+    "action": {"type": "string"},
+    "risk_level": {"type": "string", "enum": ["medium", "high", "critical"]},
+    "reason": {"type": "string"},
+    "token": {"type": "string"},
+    "expires_at": {"type": "number"},
+    "payload": {"type": "object"}
+  },
+  "additionalProperties": false
+}

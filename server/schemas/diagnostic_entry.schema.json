@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "godot-mcp/diagnostic-entry",
+  "title": "DiagnosticEntry",
+  "type": "object",
+  "required": ["level", "message", "source"],
+  "properties": {
+    "level": {"type": "string", "enum": ["error", "warning", "info"]},
+    "message": {"type": "string"},
+    "source": {"type": "string"},
+    "file": {"type": ["string", "null"]},
+    "line": {"type": ["integer", "null"], "minimum": 1},
+    "column": {"type": ["integer", "null"], "minimum": 1}
+  },
+  "additionalProperties": false
+}

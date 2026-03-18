@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "godot-mcp/capabilities",
+  "title": "Capabilities",
+  "type": "object",
+  "required": ["godot_version", "supported_methods", "limits", "feature_flags"],
+  "properties": {
+    "godot_version": {"type": "string"},
+    "supported_methods": {"type": "array", "items": {"type": "string"}},
+    "limits": {"type": "object", "additionalProperties": {"type": "integer"}},
+    "feature_flags": {"type": "object", "additionalProperties": {"type": "boolean"}}
+  },
+  "additionalProperties": false
+}

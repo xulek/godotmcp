@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "godot-mcp/property-patch",
+  "title": "PropertyPatch",
+  "type": "object",
+  "required": ["path", "value"],
+  "properties": {
+    "path": {"type": "string"},
+    "type_hint": {"type": ["string", "null"]},
+    "value": {}
+  },
+  "additionalProperties": false
+}
