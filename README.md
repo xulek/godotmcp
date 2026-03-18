@@ -2,7 +2,7 @@
 
 > Local [Model Context Protocol](https://modelcontextprotocol.io) bridge for controlling the **Godot 4.6** editor from AI clients.
 
-[![CI](https://github.com/your-username/godot_mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/your-username/godot_mcp/actions/workflows/ci.yml)
+[![CI](https://github.com/xulek/godotmcp/actions/workflows/ci.yml/badge.svg)](https://github.com/xulek/godotmcp/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Godot](https://img.shields.io/badge/godot-4.6-478CBF)
 ![MCP](https://img.shields.io/badge/MCP-1.0-green)
